@@ -1,7 +1,6 @@
 <div align="center">
 
-# Compositionally-Aware Longitudinal Microbiome Analysis for IBD Classification 
-### A Reproducible Re-Analysis of the HMP2 IBDMDB Cohort
+# Static and Dynamic Microbiome Instability in IBD: A Methodologically Corrected, Participant-Level Re-Analysis of HMP2 IBDMDB
 
 # HMP2 IBD Microbiome Longitudinal Analysis
 
